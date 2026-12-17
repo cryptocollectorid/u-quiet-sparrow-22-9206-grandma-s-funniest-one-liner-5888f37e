@@ -14,3 +14,8 @@ cat /output/entry.txt
 ```
 
 Set `MAKEFUN_OUTPUT_DIR` to write `entry.txt` somewhere else. Standard library only, no dependencies.
+
+The script first runs `check_grandmas_staircase`, which refuses an empty
+quip, any embedded line break, or text longer than 120 characters.
+That guard keeps grandma's town-crier knees inside the one-liner limit
+before a single byte of `entry.txt` is written to disk.
